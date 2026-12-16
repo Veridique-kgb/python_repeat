@@ -1,0 +1,69 @@
+# Qn1. Take three inputs from a user, separately. Print the largest of the numbers.
+#     Hint: Determine what type of data is taken in as input.
+
+num1=int(input("Enter first number: "))
+num2=int(input("Enter second number: "))
+num3=int(input("Enter third number: "))
+
+# First method: this can be solved using max inbuilt function
+
+print("The largest number is: ", max(num1, num2, num3))
+
+if num1>num2 and num1>num3:
+    print("The largest number is num1")
+elif num2>num1 and num2>num3:
+    print("The largest number is num2")
+else:
+    print("The largest number is num3")
+
+# Qn2. Write a Python program that checks if a variable x is between 10 and 20 (inclusive)
+# and if another variable y is greater than 100. If both conditions are true, print "Conditions met",
+#  otherwise print "Conditions not met"
+
+
+x=int(input("Enter the value of x: "))
+y=int(input("Enter the value of y: "))
+
+if x>=10 and x<=20 and y>100:
+    print("Conditions met")
+else:
+    print("Conditions not met")
+
+# shorter way
+
+if 10<= x >=20 and y>100:
+    print("Conditions met")
+else:
+    print("Conditions not met")
+
+# Qn3. 3.Given a list valid_ids = [101, 102, 103] and a variable user_id = 105, write a conditional statement that:
+# Prints "Access Granted" if user_id is in valid_ids.
+# Prints "Access Denied" if user_id is not in valid_ids.
+
+valid_ids = [101, 102, 103]
+user_id = 105
+
+if user_id in valid_ids:
+    print('Access granted')
+else:
+    print("Access denied")
+
+# Qn4. Given a variable value that could be of any type, write a conditional statement that:
+# Prints "String Detected" if value is a string.
+# Prints "Integer Detected" if value is an integer.
+# Prints "Unknown Type" for any other type.
+
+value="657487"
+
+if type(value)==str:
+    print("String Detected")
+elif type(value)==int:
+    print("Integer Detected")
+else:
+    print("Unknown Type")
+
+
+
+
+
+    

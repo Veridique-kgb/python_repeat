@@ -47,3 +47,20 @@ print(numbers)
 
 numbers.remove(70)
 print(numbers)
+
+my_list=['alex','mike',[10,20,['apple','mango',['jane', 'mary']],30],True,False]
+
+#display False
+
+print(my_list[4])
+
+# display 10
+print(my_list[2][0])
+
+#display apple
+
+print(my_list[2][2][0])
+
+#display mary
+
+print(my_list[2][2][2][1])
