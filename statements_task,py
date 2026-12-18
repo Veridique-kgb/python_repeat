@@ -78,7 +78,7 @@ else:
 
 password="secret123"
 
-your_password=input('Enter your password: ').lower()
+your_password=input('Enter your password: ').lower().strip()
 
 if your_password==password:
     print("Access granted")
@@ -111,7 +111,7 @@ else:
 # If it is, print "Transaction exceeds the limit for Premium accounts."
 # If not, print "Transaction approved."
 
-account_type=input('enter the type of your account (Standard/Premium): ')
+account_type=input('enter the type of your account (Standard/Premium): ').capitalize()
 
 if account_type=="Standard":
     amount=float(input("Enter the amount on your standard account: "))
@@ -132,6 +132,36 @@ else:
 # If str1 is longer than str2, print "str1 is longer".
 # If str2 is longer than str1, print "str2 is longer".
 # If both have equal length, print "Both are of equal length".
+
+str1=input('Enter the first random word: ')
+str2=input("Enter the second random word: ")
+
+if len(str1)>len(str2):
+    print("Str1 is longer")
+elif len(str2)>len(str1):
+    print("Str2 is longer")
+else:
+    print("Both are of equal length")
+
+
+# Qn10.  Given x = 7 and y = 14, write nested conditional statements that print:
+# "x and y are both even" if both x and y are even numbers.
+# "Only y is even" if only y is even.
+# "Neither x nor y are even" if both are odd.
+
+x=7
+y=14
+
+if x%2==0 and y%2==0:
+    print("x and y are both even")
+    if y%2==0:
+        print("Only y us even")
+    else:
+        print("Only x is even")
+
+else:
+    print("Neither x nor y are even")
+
 
 
 
